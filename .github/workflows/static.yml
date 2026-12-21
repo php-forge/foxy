@@ -17,4 +17,4 @@ permissions:
 
 jobs:
   phpstan:
-    uses: php-forge/actions/.github/workflows/phpstan.yml@a574dbe95fc370db1b7b5ea546cd5ff5b70304d6 # v3.0.0
+    uses: php-forge/actions/.github/workflows/phpstan.yml@c1f9e763607d6566a3175016e2a0e6a9fc7a09e3 # v3.0.0
